@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panda Panda | Diet Diary</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="topbar">
+      <a class="brand" href="#">🐼 Panda Panda</a>
+      <span class="tag">GIANT PANDA DIET DIARY</span>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">A little look at the daily menu</p>
+        <h1>What pandas eat<span>.</span></h1>
+        <p class="intro">
+          Bamboo is the star of the show. Explore the typical diet mix
+          and how much of the day pandas spend eating.
+        </p>
+      </div>
+      <div class="panda-badge" aria-hidden="true">🐼</div>
+    </section>
+
+    <section class="stats" aria-label="Panda diet facts">
+      <article class="stat-card">
+        <span class="stat-icon">🎋</span>
+        <p class="stat-label">Main food</p>
+        <h2>Bamboo</h2>
+        <p class="stat-note">The biggest part of the menu</p>
+      </article>
+
+      <article class="stat-card">
+        <span class="stat-icon">⏰</span>
+        <p class="stat-label">Eating time</p>
+        <h2>12–14 hrs</h2>
+        <p class="stat-note">Can be spent eating each day</p>
+      </article>
+
+      <article class="stat-card">
+        <span class="stat-icon">🧺</span>
+        <p class="stat-label">Food refresh</p>
+        <h2>Multiple times</h2>
+        <p class="stat-note">Bamboo may be restocked daily</p>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel chart-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">THE MENU</p>
+            <h2>Typical diet mix</h2>
+          </div>
+          <span class="pill">Estimated share</span>
+        </div>
+
+        <div class="chart-wrap">
+          <canvas id="dietChart" aria-label="Chart of a panda's typical diet mix"></canvas>
+        </div>
+
+        <p class="chart-caption">
+          Bamboo makes up around 90% of a giant panda’s diet. The other
+          foods shown here are grouped together as an approximate share.
+        </p>
+      </article>
+
+      <article class="panel diary-panel">
+        <p class="eyebrow">A DAY IN THE DIARY</p>
+        <h2>Little bites, all day</h2>
+
+        <div class="diary-list">
+          <div class="diary-row">
+            <span class="time">Most of the day</span>
+            <span class="food">🎋 Bamboo munching</span>
+          </div>
+          <div class="diary-row">
+            <span class="time">Throughout the day</span>
+            <span class="food">😴 Rest between meals</span>
+          </div>
+          <div class="diary-row">
+            <span class="time">At the zoo</span>
+            <span class="food">🍎 Fruit, veg &amp; panda cakes</span>
+          </div>
+          <div class="diary-row">
+            <span class="time">Several times daily</span>
+            <span class="food">🧺 Fresh bamboo top-up</span>
+          </div>
+        </div>
+
+        <div class="fun-fact">
+          <span>💡</span>
+          <p><strong>Panda fact:</strong> Pandas can be picky about which bamboo they choose!</p>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>Panda Panda · Diet Diary</span>
+      <span>Made with care for curious panda fans 🐾</span>
+    </footer>
+  </main>
+</body>
+</html>
